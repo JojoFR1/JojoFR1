@@ -19,7 +19,7 @@
 
 <h2>💻Tools & Languages</h2>
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=idea,rider,clion,vscode,github,git,discord,java,gradle,godot,c,cpp,python"/>
+    <img src="https://skillicons.dev/icons?i=idea,rider,clion,webstorm,github,git,discord,java,gradle,godot,c,html,js,css,python"/>
   </a>
 
 <h2>📊My Coding Stats</h2>
